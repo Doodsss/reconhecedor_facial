@@ -1,0 +1,25 @@
+{
+  "name": "face-recognition-dev",
+  "version": "1.0.0",
+  "description": "Development environment for face recognition Python project",
+  "scripts": {
+    "test": "\"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" -m unittest discover tests",
+    "dev": "cd examples && \"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" facerec_from_webcam.py",
+    "dev:picture": "cd examples && \"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" find_faces_in_picture.py",
+    "dev:features": "cd examples && \"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" find_facial_features_in_picture.py",
+    "dev:recognize": "cd examples && \"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" recognize_faces_in_pictures.py",
+    "dev:webcam": "cd examples && \"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" facerec_from_webcam.py",
+    "dev:webcam-fast": "cd examples && \"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" facerec_from_webcam_faster.py",
+    "dev:video": "cd examples && \"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" facerec_from_video_file.py",
+    "dev:web-service": "cd examples && \"D:\\Programas\\miniconda3\\envs\\face_recognition\\python.exe\" web_service_example.py",
+    "install-deps": "\"D:\\Programas\\miniconda3\\envs\\face_recognition\\Scripts\\pip.exe\" install -r requirements.txt",
+    "install-dev-deps": "\"D:\\Programas\\miniconda3\\envs\\face_recognition\\Scripts\\pip.exe\" install -r requirements_dev.txt"
+  },
+  "keywords": ["face-recognition", "python", "computer-vision", "opencv"],
+  "author": "Face Recognition Development Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ageitgey/face_recognition.git"
+  }
+}
